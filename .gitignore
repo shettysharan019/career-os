@@ -1,0 +1,8 @@
+# Your own data never leaves your machine. Only profile.example/ is public.
+profile/
+# Every env file stays local; only the example is shared.
+.env*
+!.env.example
+*.pdf
+*.docx
+.DS_Store
