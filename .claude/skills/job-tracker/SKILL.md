@@ -1,6 +1,6 @@
 ---
 name: job-tracker
-description: Keep profile/tracker.csv current (companies, roles, stages, contacts, next actions) and say what to do today. Use for "add this job", "update tracker", "what's my pipeline", "what should I do today", or at the start of a job-hunt session.
+description: Keep the tracker (profile/tracker.csv, or the Google Sheet named in profile.md) current (companies, roles, stages, contacts, next actions) and say what to do today. Use for "add this job", "update tracker", "what's my pipeline", "what should I do today", or at the start of a job-hunt session.
 ---
 
 # Job tracker

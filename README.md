@@ -2,9 +2,9 @@
 
 Run a job hunt as a system, with [Claude Code](https://claude.com/claude-code).
 
-Your facts live in one private folder. Seven skills turn them into a tailored resume,
-outreach drafts, mock interviews, daily DSA practice, a pipeline tracker and public proof of
-work. Nothing leaves your machine without your yes.
+Your facts live in one private folder. Eight skills turn them into a resume tailored to every job,
+applications, outreach drafts, mock interviews, daily DSA practice, a pipeline tracker and
+public proof of work. Nothing leaves your machine without your yes.
 
 ## Why
 
@@ -25,16 +25,19 @@ source and a date.**
 profile/            ← private, gitignored: your facts
   profile.md          goal, positioning, lanes, what must never be public
   evidence.md         every claim, with source and date
-  tracker.csv         companies, stages, next actions
-  dsa-log.md          daily problem plan and log
+  tracker.csv         companies, stages, next actions (or a Google Sheet named in profile.md)
+  dsa-log.md          daily problem plan, log and progress
+  interview-log.md    company research, topic tracker, mock scores
+  applications/       one packet per role, plus the daily log
 
 .claude/skills/     ← public: the process
   evidence-refresh    re-collect numbers from dashboards, repos, GitHub
+  apply-daily         the daily applications session: research, tailor, fill, log
   resume-tailor       base variants per lane, or tailored to one JD
-  interview-drill     mock rounds with follow-ups and a 1–4 score
+  interview-session   mock interviews, one question at a time, scored and tracked
   outreach            find the right person, draft the message (never sends)
   job-tracker         today's 3 actions, funnel, gap to goal
-  dsa-coach           today's problems, graded hints, code review, log
+  dsa-session         today's problems, graded hints, code review, redo queue
   proof-of-work       secret scan → privacy check → case-study README → per-item yes
 ```
 
@@ -46,9 +49,10 @@ profile/            ← private, gitignored: your facts
    your work and your numbers, and fills in `profile/`.
 4. Then, day to day:
    - "What should I do today?" → `job-tracker`
-   - "Today's problems" → `dsa-coach`
+   - "Applications session" → `apply-daily`
+   - "DSA session" → `dsa-session`
    - "Tailor my resume to this JD: <link>" → `resume-tailor`
-   - "Grill me on my resume" → `interview-drill`
+   - "Interview session" → `interview-session`
    - "Write a referral message for <company>" → `outreach`
    - "Make <repo> public" → `proof-of-work`
 

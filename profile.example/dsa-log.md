@@ -1,5 +1,19 @@
 # DSA log
 
+- Language: 
+- Time box per day: 1–1.5 hours (2 planned problems + 1 extra medium)
+- Optional tracks: (for example concurrency coding, if a target company tests it)
+
+## Progress
+
+| Topic | Planned | Done | ✅ | 🟡 | ❌ |
+|---|---|---|---|---|---|
+
+## Redo queue
+
+| Problem | First try | Redo on | Result |
+|---|---|---|---|
+
 ## Plan
 
 | Day | Date | Topic | Problem 1 | Problem 2 |

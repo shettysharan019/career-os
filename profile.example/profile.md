@@ -35,3 +35,21 @@ Private once copied to `profile/`. Every Career OS skill reads this first.
 - GitHub:
 - LinkedIn:
 - Site / portfolio:
+
+## Applications
+
+- Daily target: 10
+- Tracker: `profile/tracker.csv` (or the link to a Google Sheet)
+
+### Application form answers (standing yes)
+
+| Field | Answer |
+|---|---|
+| Notice period | |
+| Current location | |
+| Current company | |
+| Current pay (only where the form makes it mandatory) | |
+| Expected pay | per role, from its band |
+| Gender | |
+| Standard candidate privacy policy | agree, after reading; flag anything unusual |
+| NDA or any other agreement | always ask |

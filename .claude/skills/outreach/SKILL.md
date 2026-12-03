@@ -7,7 +7,7 @@ description: Find the right person at a target company and draft a short referra
 
 ## Steps
 
-1. **Pick the target** from `profile/tracker.csv`, or the company the person named.
+1. **Pick the target** from the tracker (`profile/tracker.csv` or the sheet in `profile.md`), or the company the person named.
 2. **Find the person.** In order: an alum of the person's college at that company; an
    engineer on the team that is hiring; the hiring manager; a recruiter last. Record the
    source of each name.
@@ -21,7 +21,7 @@ description: Find the right person at a target company and draft a short referra
 5. **Check boundaries** in `profile.md` before the draft is saved.
 6. **Save as a draft only.** With an email connector, create a draft. Otherwise write it to
    `profile/outreach/<company>-<name>.md`.
-7. **Log it** in `profile/tracker.csv`: contact, date, next action = follow up in 5 working
+7. **Log it** in the tracker: contact, date, next action = follow up in 5 working
    days.
 
 ## Follow-ups
