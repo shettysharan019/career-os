@@ -41,6 +41,31 @@ offer → closed-won / closed-lost`.
 4. **Write the packet, never send it.** One file per role in `profile/applications/`: fit
    table, form answers, a referral note under 300 characters. The person sends and submits.
 
+## Asking a referrer about the interview
+
+Never in the first message: the first message asks only for the referral. Ask once they have
+said yes, or once the referral is submitted, as a thank-you plus a few questions.
+
+1. **Thank first, then ask.** One line of thanks, then at most 4 questions, numbered, so a
+   busy engineer can answer in 2 minutes from a phone.
+2. **Ask about the shape, not the questions.** "Which topics come up" gets an answer; "what
+   are the exact questions" reads as asking them to break a confidentiality promise.
+3. **The question bank** (pick 3–4 that fit the role):
+   1. How many rounds, and what is each one: coding, system design, a deep dive into past
+      work, a manager round?
+   2. In the coding round, is it DSA on a shared editor, or a practical task (debug this
+      service, write a script)? Roughly which difficulty?
+   3. For an SRE or platform role: is there a troubleshooting or on-call scenario round? Which
+      tools does it lean on (Kubernetes, Linux, networking, Terraform)?
+   4. What does the team value most in a hire at this level, and where do people usually
+      fall short?
+   5. Is there anything you wish you had prepared more for when you interviewed?
+   6. Who would I be working with, and what is the team building this quarter?
+4. **Offer a call.** "Happy to do a 10-minute call if that's easier." Many people say more
+   on a call than in writing.
+5. **Write down every answer** in the role's packet under "Interview intel", with the date
+   and who said it, and turn it into practice items before the interview.
+
 ## Weekly review (Sunday)
 
 Conversion per stage, which source works (referral vs cold vs portal), and what to change.
