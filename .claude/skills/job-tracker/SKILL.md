@@ -28,6 +28,19 @@ offer → closed-won / closed-lost`.
 - Every row has a `next_action` and a `next_action_on`. A row without a next step is dead.
 - Moving to `closed-lost`: write one line on why in `notes`. Read these weekly for patterns.
 
+## Scouting new roles
+
+1. **Company boards first.** Greenhouse (`boards-api.greenhouse.io/v1/boards/<co>/jobs`), Ashby
+   and Lever have public JSON APIs: the post, its date and its form questions, with no login.
+2. **LinkedIn for breadth.** Search the past week, by role and city, then filter out staffing
+   agencies, IT-services firms and titles above the person's level. Read the full post before
+   adding a row: the years asked and the stack decide fit, not the title.
+3. **A referral beats a cold apply.** Most posts show "200+ applicants". For each shortlisted
+   company, look for a 1st-degree connection, then an alum of the person's college, then a
+   2nd-degree engineer with many mutuals. Put the name in `contact`.
+4. **Write the packet, never send it.** One file per role in `profile/applications/`: fit
+   table, form answers, a referral note under 300 characters. The person sends and submits.
+
 ## Weekly review (Sunday)
 
 Conversion per stage, which source works (referral vs cold vs portal), and what to change.
