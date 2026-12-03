@@ -11,6 +11,13 @@ description: Build or tailor a one-page resume from profile/evidence.md, as a ba
 - `profile/evidence.md`: the only allowed source of claims.
 - Optional: a job description (pasted text or URL).
 
+## Every application gets its own resume
+
+A base variant is a starting point, never what goes out. Before any form is filled, tailor it
+to that one job: a generic resume matched about 5 of a JD's 25 keywords, and the tailored
+one 17, with no new claims. Research the company first (product, scale, interview loop, pay
+band) and flag a band far below the person's goal before they spend effort on it.
+
 ## Steps
 
 1. **Pick the lane.** With a JD, match it to a lane in `profile.md`. Without one, build the
@@ -30,8 +37,11 @@ description: Build or tailor a one-page resume from profile/evidence.md, as a ba
 7. **Run the interview test.** For every bullet, write the first question an interviewer
    would ask and check the person can answer it from `evidence.md`. Flag any bullet that
    fails.
-8. **Save** to `profile/resumes/<variant>-<yyyy-mm-dd>.md`, and convert it to PDF or DOCX
-   if asked.
+8. **Score the keywords.** Count how many of the JD's keywords appear, singular or plural.
+   Raise the score only by renaming true facts into the JD's words (for example "DNS, VPC,
+   CDN" → "networking"). A keyword with no evidence stays missing and goes on the prep list.
+9. **Save** one file per company (for example `profile/resumes/tailored/<company>`), render
+   it to PDF, and check it is still one page.
 
 ## Output
 
